@@ -1,7 +1,7 @@
 ### development memo
 
 * back  : go/gin
-* front : vue.js
+* front : React
 * db    : mysql
 
 

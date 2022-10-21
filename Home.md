@@ -1,8 +1,8 @@
 ### development memo
 
-back  : go/gin
-front : vue.js
-db    : mysql
+* back  : go/gin
+* front : vue.js
+* db    : mysql
 
 
 

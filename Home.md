@@ -1,1 +1,8 @@
-Welcome to the 360 wiki!
+### development memo
+
+back  : go/gin
+front : vue.js
+db    : mysql
+
+
+
